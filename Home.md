@@ -1,0 +1,1 @@
+![mnist-photo](http://corochann.com/wp-content/uploads/2017/02/mnist_plot.png)
